@@ -35,7 +35,7 @@ const String WUNDERGROUND_COUNTRY = "your country";
 const String WUNDERGROUND_CITY = "your city";
 
 ## Upload the code ##
-`6.`   Configure your Board _NB:  NodeMCU 1.0(ESP-12E Module)_
-Make sure you have the clock speed set to 160Mhz  
-Upload speed set to 921600 (try others speed if upload errors. such as 115200)
-`6.1`  Upload the sketch:  Click the Upload button in Arduino IDE (Or press Ctrl+U)
+`6.` Configure your Board _NB:  NodeMCU 1.0(ESP-12E Module)_
+Make sure you have the clock speed set to 160Mhz_
+Upload speed set to 921600 (try others speed if upload errors. such as 115200)_
+`6.1` Upload the sketch:  Click the Upload button in Arduino IDE (Or press Ctrl+U)
