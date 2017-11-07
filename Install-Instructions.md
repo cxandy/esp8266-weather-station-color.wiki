@@ -21,9 +21,9 @@ https://github.com/cxandy/esp8266-weather-station-color
 ## Initial Configuration ##
 `4.`   Open the Arduino IDE and open esp8266-weather-station-color.ino
 `4.1` edit setting. h file     
-Make sure BOARD define:
-//#define BOARD SQUIX 
-#define BOARD AZSMZ_1_1    
+Make sure BOARD define:    
+//#define BOARD SQUIX     
+#define BOARD AZSMZ_1_1        
 
 Make sure Wifi settings:    
 #define WIFI_SSID "your ssid"    
@@ -36,6 +36,6 @@ const String WUNDERGROUND_CITY = "your city";
 
 ## Upload the code ##
 `5.` Configure your Board _NB:  NodeMCU 1.0(ESP-12E Module)    
-Make sure you have the clock speed set to 160Mhz    
-Upload speed set to 921600 (try others speed if upload errors. such as 115200)    
+  Make sure you have the clock speed set to 160Mhz    
+  Upload speed set to 921600 (try others speed if upload errors. such as 115200)    
 `5.1` Upload the sketch:  Click the Upload button in Arduino IDE (Or press Ctrl+U)
