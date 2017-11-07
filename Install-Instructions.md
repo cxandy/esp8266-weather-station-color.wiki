@@ -14,28 +14,28 @@
 
 ## Download the code ##
 
-`4.`   Download this project:    
+`3.`   Download this project:    
 https://github.com/cxandy/esp8266-weather-station-color     
-`4.1`   Extract it to your sketchbook or other location     
+`3.1`   Extract it to your sketchbook or other location     
 
 ## Initial Configuration ##
-`5.`   Open the Arduino IDE and open esp8266-weather-station-color.ino
-`5.1` edit setting. h file 
+`4.`   Open the Arduino IDE and open esp8266-weather-station-color.ino
+`4.1` edit setting. h file     
 Make sure BOARD define:
 //#define BOARD SQUIX 
-#define BOARD AZSMZ_1_1
+#define BOARD AZSMZ_1_1    
 
-Make sure Wifi settings:
-#define WIFI_SSID "your ssid"
-#define WIFI_PASS "your pass"
+Make sure Wifi settings:    
+#define WIFI_SSID "your ssid"    
+#define WIFI_PASS "your pass"    
 
-Make sure wundergrround settings:
-const String WUNDERGRROUND_API_KEY = "your api";
-const String WUNDERGROUND_COUNTRY = "your country";
-const String WUNDERGROUND_CITY = "your city";
+Make sure wundergrround settings:    
+const String WUNDERGRROUND_API_KEY = "your api";    
+const String WUNDERGROUND_COUNTRY = "your country";    
+const String WUNDERGROUND_CITY = "your city";    
 
 ## Upload the code ##
-`6.` Configure your Board _NB:  NodeMCU 1.0(ESP-12E Module)_
-Make sure you have the clock speed set to 160Mhz_
-Upload speed set to 921600 (try others speed if upload errors. such as 115200)_
-`6.1` Upload the sketch:  Click the Upload button in Arduino IDE (Or press Ctrl+U)
+`5.` Configure your Board _NB:  NodeMCU 1.0(ESP-12E Module)    
+Make sure you have the clock speed set to 160Mhz    
+Upload speed set to 921600 (try others speed if upload errors. such as 115200)    
+`5.1` Upload the sketch:  Click the Upload button in Arduino IDE (Or press Ctrl+U)
