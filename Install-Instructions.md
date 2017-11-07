@@ -19,8 +19,10 @@ https://github.com/cxandy/esp8266-weather-station-color
 `3.1`   Extract it to your sketchbook or other location     
 
 ## Initial Configuration ##
+
 `4.`   Open the Arduino IDE and open esp8266-weather-station-color.ino
 `4.1` edit setting. h file     
+
 Make sure BOARD define:    
 //#define BOARD SQUIX     
 #define BOARD AZSMZ_1_1        
