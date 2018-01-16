@@ -36,6 +36,8 @@ const String WUNDERGRROUND_API_KEY = "your api";
 const String WUNDERGROUND_COUNTRY = "your country";    
 const String WUNDERGROUND_CITY = "your city";    
 
+#define UTC_OFFSET + 1     // change the time zone
+
 ## Upload the code ##
 `5.` Configure your Board:    
   NodeMCU 1.0(ESP-12E Module)    
