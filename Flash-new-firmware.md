@@ -4,10 +4,10 @@
 
 ## Start flash new Firmware. ##
   
-  1.open esp8266flasher.exe
-  2.set "config" please choice your downloaded firmware.
-  3.set "Advanced"
-  4.start flash
-  5.reboot
+  1.open esp8266flasher.exe    
+  2.set "config" please choice your downloaded firmware.    
+  3.set "Advanced"    
+  4.start flash    
+  5.reboot    
 
 
